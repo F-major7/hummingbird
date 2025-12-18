@@ -16,6 +16,9 @@ __pycache__/
 *.swo
 *~
 
+# Claude Code local settings
+.claude/*.local.json
+
 # OS
 .DS_Store
 Thumbs.db
